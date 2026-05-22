@@ -29,12 +29,12 @@ import ChatBot from './ChatBot';
 
 /* ── Demo Employees ── */
 const INIT_EMP = [
-  { id:1, _id:'demo-user-1', name:'Sam',  department:'Design',      role:'employee', points:74,  attendance:96,  avatarColor:'#06B6D4', email:'sam@nexforce.in',   streak:2, longestStreak:4, tasksCompleted:3, tasksOnTime:2 },
-  { id:2, _id:'demo-user-2', name:'Ram',  department:'Engineering', role:'employee', points:101, attendance:100, avatarColor:'#818CF8', email:'ram@nexforce.in',  streak:5, longestStreak:7, tasksCompleted:5, tasksOnTime:5 },
-  { id:3, _id:'demo-user-3', name:'Ben',  department:'Marketing',   role:'employee', points:38,  attendance:82,  avatarColor:'#F43F5E', email:'ben@nexforce.in',    streak:0, longestStreak:3, tasksCompleted:4, tasksOnTime:2 },
-  { id:4, _id:'demo-user-4', name:'Nick', department:'Engineering', role:'employee', points:128, attendance:98,  avatarColor:'#10B981', email:'nick@nexforce.in',   streak:7, longestStreak:10, tasksCompleted:6, tasksOnTime:6 },
-  { id:5, _id:'demo-user-5', name:'Mike', department:'Design',      role:'employee', points:89,  attendance:94,  avatarColor:'#F59E0B', email:'mike@nexforce.in',   streak:3, longestStreak:5, tasksCompleted:4, tasksOnTime:3 },
-  { id:6, _id:'demo-user-6', name:'Sara', department:'Marketing',   role:'employee', points:115, attendance:99,  avatarColor:'#EC4899', email:'sara@nexforce.in',   streak:4, longestStreak:8, tasksCompleted:7, tasksOnTime:6 },
+  { id:1, _id:'demo-user-1', name:'Sam',  department:'Design',      role:'employee', points:74,  attendance:96,  avatarColor:'#06B6D4', email:'sam@nextforce.in',   streak:2, longestStreak:4, tasksCompleted:3, tasksOnTime:2 },
+  { id:2, _id:'demo-user-2', name:'Ram',  department:'Engineering', role:'employee', points:101, attendance:100, avatarColor:'#818CF8', email:'ram@nextforce.in',  streak:5, longestStreak:7, tasksCompleted:5, tasksOnTime:5 },
+  { id:3, _id:'demo-user-3', name:'Ben',  department:'Marketing',   role:'employee', points:38,  attendance:82,  avatarColor:'#F43F5E', email:'ben@nextforce.in',    streak:0, longestStreak:3, tasksCompleted:4, tasksOnTime:2 },
+  { id:4, _id:'demo-user-4', name:'Nick', department:'Engineering', role:'employee', points:128, attendance:98,  avatarColor:'#10B981', email:'nick@nextforce.in',   streak:7, longestStreak:10, tasksCompleted:6, tasksOnTime:6 },
+  { id:5, _id:'demo-user-5', name:'Mike', department:'Design',      role:'employee', points:89,  attendance:94,  avatarColor:'#F59E0B', email:'mike@nextforce.in',   streak:3, longestStreak:5, tasksCompleted:4, tasksOnTime:3 },
+  { id:6, _id:'demo-user-6', name:'Sara', department:'Marketing',   role:'employee', points:115, attendance:99,  avatarColor:'#EC4899', email:'sara@nextforce.in',   streak:4, longestStreak:8, tasksCompleted:7, tasksOnTime:6 },
 ];
 
 /* ── Demo Tasks (rich model) ── */
@@ -163,7 +163,7 @@ export default function MainLayout({ user, onLogout }) {
         {/* Brand */}
         <div style={{ padding:'18px 14px', borderBottom:'1px solid var(--sidebar-border)', display:'flex', alignItems:'center', gap:10, flexShrink:0 }}>
           <div style={{ width:36, height:36, borderRadius:10, background:'linear-gradient(135deg,#5B5FEF,#818CF8)', display:'flex', alignItems:'center', justifyContent:'center', fontSize:17, flexShrink:0, boxShadow:'0 4px 12px rgba(91,95,239,0.4)' }}>🏢</div>
-          {!collapsed && <div><div style={{ fontWeight:800, fontSize:14, color:'#FFFFFF' }}>HRM Portal</div><div style={{ fontSize:10, color:'var(--sidebar-txt)' }}>v2.1</div></div>}
+          {!collapsed && <div><div style={{ fontWeight:800, fontSize:14, color:'#FFFFFF' }}>NextForce</div><div style={{ fontSize:10, color:'var(--sidebar-txt)' }}>v2.1</div></div>}
         </div>
 
         {/* Nav */}

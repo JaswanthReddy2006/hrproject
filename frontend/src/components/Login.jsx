@@ -98,7 +98,7 @@ export default function Login({ onLogin }) {
             boxShadow: '0 12px 40px rgba(91,95,239,0.4), inset 0 0 15px rgba(255,255,255,0.3)',
             border: '1px solid rgba(255,255,255,0.2)',
           }}>🏢</div>
-          <h1 className="grad-text" style={{ fontSize: '38px', fontWeight: 900, letterSpacing: '-1.5px', marginBottom: '8px' }}>HRM Portal</h1>
+          <h1 className="grad-text" style={{ fontSize: '38px', fontWeight: 900, letterSpacing: '-1.5px', marginBottom: '8px' }}>NextForce</h1>
           <p style={{ color: '#8FA8C4', fontSize: '15px', fontWeight: 500 }}>Next-Gen Human Resource Management</p>
         </div>
 
